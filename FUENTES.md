@@ -77,7 +77,7 @@ Este archivo respalda cada lugar del catálogo de Casas Embrujadas. Fuentes cons
 
 ## Imágenes
 
-Todas provienen de Wikimedia Commons. Se usan sin modificar, con autor y licencia visibles en el detalle de cada casa.
+Las fotografías de las casas provienen de Wikimedia Commons. Se usan sin modificar, con autor y licencia visibles en el detalle de cada casa. Las casas sin fotografía libre usan una ilustración del proyecto, indicada al final de esta sección.
 
 | Casa | Autor | Licencia | Página del archivo |
 |---|---|---|---|
@@ -101,8 +101,8 @@ Todas provienen de Wikimedia Commons. Se usan sin modificar, con autor y licenci
 | 12. Casillero del Diablo | Rjcastillo | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Frente_Casa_Patronal_Concha_y_Toro.jpg |
 | 13. Palacio de Piedra Rosa | Carlos yo | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Playa_El_Papagayo,_Quintero_20230916.jpg |
 
-Las casas 5, 7 y 11 no tienen fotografía con licencia libre y usan una ilustración propia.
+Las casas 5, 7 y 11 no tienen fotografía con licencia libre y usan una ilustración propia del proyecto (`placeholder-casa.svg`, en el frontend), sin autor ni licencia externos.
 
 ## Audio
 
-Pendiente. Se completa cuando se agregue el sonido ambiente.
+El sonido ambiente no usa archivos de audio: se genera en el navegador con la Web Audio API, a partir de ruido filtrado que imita el viento y un tono grave de 55 Hz. Por eso no tiene autor externo ni licencia que citar. El código está en `src/utils/ambiente.js` del repositorio del frontend.
