@@ -67,7 +67,7 @@ GRANT USAGE, SELECT ON ALL SEQUENCES IN SCHEMA public TO casas_app;
 
 | Variable | Ejemplo | Para qué |
 |---|---|---|
-| `DB_URL` | `jdbc:postgresql://ep-…-pooler.us-east-1.aws.neon.tech/casas_embrujadas?sslmode=require` | Conexión a Neon |
+| `DB_URL` | `jdbc:postgresql://ep-xxxx-pooler.us-east-1.aws.neon.tech/casas_embrujadas?sslmode=require` | Conexión a Neon |
 | `DB_USERNAME` | `casas_app` | Rol de la aplicación |
 | `DB_PASSWORD` | | Contraseña de `casas_app` |
 | `JWT_SECRET` | | Secreto en Base64 de al menos 32 bytes para firmar los tokens |
@@ -108,7 +108,7 @@ casas-embrujadas-api/
 ├── src/main/java/cl/duoc/casasembrujadas/
 │   ├── config/  controller/  dto/  exception/  mapper/  model/
 │   └── report/  repository/  scheduler/  security/  service/
-└── src/test/java/…            Pruebas unitarias (…Test) y de integración (…IT)
+└── src/test/java/             Pruebas unitarias (clases Test) y de integración (clases IT)
 ```
 
 ## Usuarios de prueba
