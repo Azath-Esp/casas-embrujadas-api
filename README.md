@@ -26,11 +26,7 @@ Autor: Dinko Ocampo
 
 ## Arquitectura
 
-```
-controller  →  service  →  repository (JDBC)  →  PostgreSQL
-    ↑             ↑
-   DTO        reglas de negocio, @Transactional
-```
+El proyecto tiene tres capas: controller, service y repository. El controller llama al service y el service llama al repository, que lee y escribe en PostgreSQL con JDBC. Los DTO se usan en el controller y las reglas de negocio, con `@Transactional`, están en el service.
 
 - `controller`: recibe la solicitud, valida el DTO y devuelve el código HTTP correcto. Rutas `/api/v1` y `/api/v2`.
 - `service`: reglas de negocio (compra, reservas de 24 horas, permisos sobre recursos propios).
@@ -41,14 +37,10 @@ controller  →  service  →  repository (JDBC)  →  PostgreSQL
 
 ## Roles y permisos
 
-| Recurso | Visitante | CLIENTE | VENDEDOR | ADMIN |
-|---|---|---|---|---|
-| Catálogo, detalle, mapa, comparador, categorías, regiones | Leer | Leer | Leer | Leer y administrar |
-| Registro e inicio de sesión | Sí | — | — | — |
-| Perfil propio (`/usuarios/me`) | — | Sí | — | Sí |
-| Comprar, reservar, favoritos, mis boletas y reservas | — | Sí | — | — |
-| Boletas de todos (lista, detalle, PDF) | — | — | Leer | Leer y anular |
-| Usuarios, reservas de todos, dashboard | — | — | — | Sí |
+- Visitante: puede ver el catálogo, el detalle, el mapa, el comparador, las categorías y las regiones, y puede registrarse e iniciar sesión.
+- CLIENTE: además ve su perfil, compra, reserva, guarda favoritos y consulta sus boletas y reservas.
+- VENDEDOR: ve el catálogo y consulta la lista y el detalle de todas las boletas.
+- ADMIN: administra casas, categorías y usuarios, ve las reservas de todos y el dashboard, y puede anular boletas.
 
 ## Requisitos
 

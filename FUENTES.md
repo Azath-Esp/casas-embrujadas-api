@@ -105,4 +105,4 @@ Las casas 5, 7 y 11 no tienen fotografía con licencia libre y usan una ilustrac
 
 ## Audio
 
-Pendiente. Se completa cuando se agregue el sonido ambiente.
+El sonido ambiente no usa archivos de audio: se genera en el navegador con la Web Audio API, a partir de ruido filtrado que imita el viento y un tono grave de 55 Hz. Por eso no tiene autor externo ni licencia que citar. El código está en `src/utils/ambiente.js` del repositorio del frontend.
