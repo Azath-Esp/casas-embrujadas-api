@@ -4,14 +4,14 @@ Evaluación Parcial 3 Desarrollo Full Stack II. Autor: Dinko Ocampo.
 
 ## Entregables
 
-- [ ] Enlace al repositorio público del backend (casas-embrujadas-api)
-- [ ] Enlace al repositorio público del frontend (casas-embrujadas-frontend)
-- [ ] Backend comprimido (.zip, sin target/ ni .env)
-- [ ] Frontend comprimido (.zip, sin node_modules/ ni .env)
-- [ ] Documento ERS terminado
-- [ ] Manual de usuario con pantallazos
-- [ ] Documentación de APIs (Excel, Anexo 3)
-- [ ] Documento de APIs e Integración (Word, Anexo 2)
+- [x] Enlace al repositorio público del backend (casas-embrujadas-api)
+- [x] Enlace al repositorio público del frontend (casas-embrujadas-frontend)
+- [x] Backend comprimido (.zip, sin target/ ni .env)
+- [x] Frontend comprimido (.zip, sin node_modules/ ni .env)
+- [x] Documento ERS terminado
+- [x] Manual de usuario con pantallazos
+- [x] Documentación de APIs (Excel, Anexo 3)
+- [x] Documento de APIs e Integración (Word, Anexo 2)
 - [ ] Presentación de 15 minutos con demo de los tres roles
 
 ## Requisitos de la pauta
